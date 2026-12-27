@@ -10,9 +10,9 @@
 
 *Curious by nature. I build, experiment, and bring ideas to life.*
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-8B78D6?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/aya-n-233186341)
-[![GitHub](https://img.shields.io/badge/GitHub-ayanayel-27213B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ayanayel)
-[![Instagram](https://img.shields.io/badge/Instagram-@ayannayel-BB78A8?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/ayannayel/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-8B78D6?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/aya-n-233186341)
+[![GitHub](https://img.shields.io/badge/GitHub-27213B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ayanayel)
+[![Instagram](https://img.shields.io/badge/Instagram-BB78A8?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/ayannayel/)
 
 </div>
 
