@@ -45,25 +45,12 @@ Music is usually the first thing I reach for — collecting songs, discovering n
 
 <div align="center">
 
-<a href="https://open.spotify.com/playlist/33u0D6qqKBV0JbJPgJa">
+<a href="https://open.spotify.com/playlist/0GkOZaqZdrHr7K87GSHFFl?si=a59efd9958354973">
   <img src="assets/vinyl-player.svg" width="100%" alt="Animated pixel-style vinyl player — open my playlist" />
 </a>
 
 <sub>Tap the record to listen.</sub>
 
-</div>
-
-## Beyond the Code
-
-- **Feroon** — the quiet night owl.
-- **Mini** — the playful chaos sprite.
-- **Spicy** — the curious little explorer.
-- **Games** — I enjoy gaming and exploring 2D game development, character design, and animation.
-
-<div align="center">
-  <img src="assets/cats.svg" width="78%" alt="Feroon, Mini and Spicy" />
-  <br/>
-  <sub>Feroon · Mini · Spicy — the unofficial quality-assurance team.</sub>
 </div>
 
 ## In the Workshop
