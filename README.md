@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="assets/Pixel%20Cat%20Trio%20Walking%20Animation.gif" width="420" alt="Feroon, Mini and Spicy walking together in pixel art" />
+<img src="assets/Pixel%20Cat%20Trio%20Walking%20Animation.gif" width="230" alt="Feroon, Mini and Spicy walking together in pixel art" />
 
 # Aya | AI & Robotics Developer
 
@@ -30,14 +30,15 @@ I enjoy learning by building projects, experimenting with new tools, and turning
   <img src="https://skillicons.dev/icons?i=py,cpp,c,arduino,opencv,matlab,flask,sqlite,git,github,vscode,html,css,js&theme=dark&perline=7" alt="Technical skills" />
 </p>
 
-## Featured Projects
+## Selected Projects
 
-| Project | What it does |
+A few projects that represent the areas I enjoy building in.
+
+| **[Gym AI](https://github.com/ayanayel/gym-ai-server)** | **[The Box](https://github.com/ayanayel/the-box-app)** |
 |---|---|
-| [Gym AI](https://github.com/ayanayel/gym-ai-server) | Collaborative computer-vision project for posture analysis. |
-| [The Box](https://github.com/ayanayel/the-box-app) | Pixel-art desktop library built with Python and PySide6. |
-| [Resume Analyzer](https://github.com/ayanayel/resume-analyzer) | Flask application for CV and job-description matching. |
-| [Farm Quests](https://github.com/ayanayel/Cats-ToDoList) | Task manager with browser and terminal versions. |
+| Computer vision · AI | Python · PySide6 · SQLite |
+| **[Resume Analyzer](https://github.com/ayanayel/resume-analyzer)** | **[Farm Quests](https://github.com/ayanayel/Cats-ToDoList)** |
+| Flask · Python | Task management · Web · CLI |
 
 ## The Soundtrack
 
