@@ -30,52 +30,17 @@ I enjoy learning by building projects, experimenting with new tools, and turning
   <img src="https://skillicons.dev/icons?i=py,cpp,c,arduino,opencv,matlab,flask,sqlite,git,github,vscode,html,css,js&theme=dark&perline=7" alt="Technical skills" />
 </p>
 
-## A Few Things I've Built
+## In My Projects
 
 <div align="center">
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-
-**[Gym AI](https://github.com/ayanayel/gym-ai-server)**
-
-Computer vision · AI
-
-A collaborative project exploring AI-based posture analysis.
-
-    </td>
-    <td width="50%" valign="top">
-
-**[The Box](https://github.com/ayanayel/the-box-app)**
-
-Python · PySide6 · SQLite
-
-A pixel-art desktop library for organizing media in one place.
-
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-
-**[Resume Analyzer](https://github.com/ayanayel/resume-analyzer)**
-
-Python · Flask
-
-A web app that compares CVs with job descriptions.
-
-    </td>
-    <td width="50%" valign="top">
-
-**[Farm Quests](https://github.com/ayanayel/Cats-ToDoList)**
-
-Task management · Web · CLI
-
-A small task manager with browser and terminal versions.
-
-    </td>
-  </tr>
-</table>
+| <a href="https://github.com/ayanayel/gym-ai-server"><img src="https://img.shields.io/badge/01-Gym%20AI-9B83D7?style=for-the-badge" /></a> | <a href="https://github.com/ayanayel/the-box-app"><img src="https://img.shields.io/badge/02-The%20Box-7772B8?style=for-the-badge" /></a> |
+|:---:|:---:|
+| **Computer Vision · AI** | **Python · PySide6 · SQLite** |
+| AI-based posture analysis and a connected gym experience. | A pixel-art desktop library for keeping media in one place. |
+| <a href="https://github.com/ayanayel/resume-analyzer"><img src="https://img.shields.io/badge/03-Resume%20Analyzer-BB83B8?style=for-the-badge" /></a> | <a href="https://github.com/ayanayel/Cats-ToDoList"><img src="https://img.shields.io/badge/04-Farm%20Quests-8B78D6?style=for-the-badge" /></a> |
+| **Python · Flask** | **Task Management · Web · CLI** |
+| A web app that compares CVs with job descriptions. | A task manager with browser and terminal versions. |
 
 </div>
 
