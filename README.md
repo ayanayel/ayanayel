@@ -12,6 +12,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-8B78D6?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/aya-n-233186341)
 [![GitHub](https://img.shields.io/badge/GitHub-ayanayel-27213B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ayanayel)
+[![Instagram](https://img.shields.io/badge/Instagram-@ayannayel-BB78A8?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/ayannayel/)
 
 </div>
 
@@ -38,11 +39,14 @@ I enjoy learning by building projects, experimenting with new tools, and turning
 | [Resume Analyzer](https://github.com/ayanayel/resume-analyzer) | Flask application for CV and job-description matching. |
 | [Farm Quests](https://github.com/ayanayel/Cats-ToDoList) | Task manager with browser and terminal versions. |
 
+## The Soundtrack
+
+Music is usually the first thing I reach for — collecting songs, discovering new sounds, and building playlists. It is a big part of how I spend my time and find inspiration.
+
+[![Listen on Spotify](https://img.shields.io/badge/My_Playlist-Listen_on_Spotify-1DB954?style=for-the-badge&logo=spotify&logoColor=white)](https://open.spotify.com/playlist/33u0D6qqKBV0JbJPgJa)
+
 ## Beyond the Code
 
-A little about what makes me me:
-
-- **Music first.** Always collecting songs, exploring sounds, and building playlists.
 - **The cats.** Feroon, Mini, and Spicy are the tiny supervisors of my life.
 - **Games.** I enjoy gaming and exploring 2D game development, character design, and animation.
 
