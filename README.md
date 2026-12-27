@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="assets/cats.svg" width="100%" alt="Feroon, Mini and Spicy — pixel-inspired cats" />
+<img src="assets/cats.svg" width="100%" alt="Feroon, Mini and Spicy — each with their own pixel personality" />
 
 # AYA.exe
 
@@ -41,13 +41,13 @@ I enjoy learning by building projects, experimenting with new tools, and turning
 
 ## The Soundtrack
 
-Music is usually the first thing I reach for — collecting songs, discovering new sounds, and building playlists. It is a big part of how I spend my time and find inspiration.
+Music is usually the first thing I reach for — collecting songs, discovering new sounds, and building playlists. It is a big part of how I spend my time and find inspiration.\n\n<div align="center">\n  <img src="assets/soundtrack.svg" width="100%" alt="Pixel-art vinyl and equalizer" />\n</div>
 
 [![Listen on Spotify](https://img.shields.io/badge/My_Playlist-Listen_on_Spotify-1DB954?style=for-the-badge&logo=spotify&logoColor=white)](https://open.spotify.com/playlist/33u0D6qqKBV0JbJPgJa)
 
 ## Beyond the Code
 
-- **The cats.** Feroon, Mini, and Spicy are the tiny supervisors of my life.
+- **Feroon** — the quiet night owl.\n- **Mini** — the playful chaos sprite.\n- **Spicy** — the curious little explorer.
 - **Games.** I enjoy gaming and exploring 2D game development, character design, and animation.
 
 <div align="center">
