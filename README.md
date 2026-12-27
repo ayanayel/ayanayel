@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="assets/cats-animated-github-transparent-corrected.gif" width="240" alt="Feroon, Mini and Spicy animated cats" />
+<img src="assets/بثابيث.gif" width="320" alt="Feroon, Mini and Spicy animated cats" />
 
 # Aya | AI & Robotics Developer
 
@@ -62,7 +62,7 @@ Music is usually the first thing I reach for — collecting songs, discovering n
 
 <div align="center">
 
-| <img src="https://img.shields.io/badge/01-Computer%20Vision-9B83D7?style=for-the-badge" /> | <img src="https://img.shields.io/badge/02-Robotics-7772B8?style=for-the-badge" /> | <img src="https://img.shields.io/badge/03-Game%20Dev-BB83B8?style=for-the-badge" /> |
+| <img src="https://img.shields.io/badge/01-Computer%20Vision-9B83D7?style=for-the-badge" /> | <img src="https://img.shields.io/badge/02-Robotics-7772B8?style=for-the-badge" /> | <img src="https://img.shields.io/badge/03-Game%20Dev-BB78B8?style=for-the-badge" /> |
 |:---:|:---:|:---:|
 | Teaching machines to see and understand. | Making software interact with the real world. | Exploring playful worlds, characters, and mechanics. |
 
