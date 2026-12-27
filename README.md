@@ -26,7 +26,7 @@ I enjoy learning by building projects, experimenting with new tools, and turning
 ## Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,cpp,c,arduino,opencv,matlab,flask,sqlite,git,github,vscode,html,css,js&theme=dark&perline=7" alt="Technical skills" />
+  <img src="https://skillicons.dev/icons?i=py,cpp,c,arduino,opencv,matlab,flask,sqlite,git,github,vscode,html,css,js&theme=dark&perline=7" alt="Technical skills" />
 </p>
 
 ## Featured Projects
