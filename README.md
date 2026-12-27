@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="assets/Pixel%20Cat%20Trio%20Walking%20Animation.gif" width="230" alt="Feroon, Mini and Spicy walking together in pixel art" />
+<img src="assets/Pixel%20Cat%20Trio%20Walking%20Animation.gif" width="145" alt="Feroon, Mini and Spicy walking together in pixel art" />
 
 # Aya | AI & Robotics Developer
 
@@ -30,15 +30,54 @@ I enjoy learning by building projects, experimenting with new tools, and turning
   <img src="https://skillicons.dev/icons?i=py,cpp,c,arduino,opencv,matlab,flask,sqlite,git,github,vscode,html,css,js&theme=dark&perline=7" alt="Technical skills" />
 </p>
 
-## Selected Projects
+## A Few Things I've Built
 
-A few projects that represent the areas I enjoy building in.
+<div align="center">
 
-| **[Gym AI](https://github.com/ayanayel/gym-ai-server)** | **[The Box](https://github.com/ayanayel/the-box-app)** |
-|---|---|
-| Computer vision · AI | Python · PySide6 · SQLite |
-| **[Resume Analyzer](https://github.com/ayanayel/resume-analyzer)** | **[Farm Quests](https://github.com/ayanayel/Cats-ToDoList)** |
-| Flask · Python | Task management · Web · CLI |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+
+**[Gym AI](https://github.com/ayanayel/gym-ai-server)**
+
+Computer vision · AI
+
+A collaborative project exploring AI-based posture analysis.
+
+    </td>
+    <td width="50%" valign="top">
+
+**[The Box](https://github.com/ayanayel/the-box-app)**
+
+Python · PySide6 · SQLite
+
+A pixel-art desktop library for organizing media in one place.
+
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+
+**[Resume Analyzer](https://github.com/ayanayel/resume-analyzer)**
+
+Python · Flask
+
+A web app that compares CVs with job descriptions.
+
+    </td>
+    <td width="50%" valign="top">
+
+**[Farm Quests](https://github.com/ayanayel/Cats-ToDoList)**
+
+Task management · Web · CLI
+
+A small task manager with browser and terminal versions.
+
+    </td>
+  </tr>
+</table>
+
+</div>
 
 ## The Soundtrack
 
