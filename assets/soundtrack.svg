@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="190" viewBox="0 0 1000 190" role="img" aria-labelledby="title desc">
+<title id="title">The Soundtrack</title><desc id="desc">A midnight pixel-art music corner with a vinyl record, equalizer bars, music notes and stars.</desc>
+<rect width="1000" height="190" rx="20" fill="#171329"/><path d="M20 150H980" stroke="#514477" stroke-width="3"/>
+<g transform="translate(70 22)"><circle cx="76" cy="70" r="62" fill="#302541" stroke="#a98be8" stroke-width="5"/><circle cx="76" cy="70" r="43" fill="none" stroke="#735a9d" stroke-width="3"/><circle cx="76" cy="70" r="25" fill="none" stroke="#735a9d" stroke-width="3"/><circle cx="76" cy="70" r="9" fill="#f0bd68"/></g>
+<g transform="translate(270 28)" fill="#9b87dc"><rect x="0" y="58" width="14" height="48" rx="3"/><rect x="25" y="35" width="14" height="71" rx="3"/><rect x="50" y="12" width="14" height="94" rx="3"/><rect x="75" y="48" width="14" height="58" rx="3"/><rect x="100" y="24" width="14" height="82" rx="3"/><rect x="125" y="62" width="14" height="44" rx="3"/><rect x="150" y="42" width="14" height="64" rx="3"/></g>
+<g fill="#f0bd68"><path d="M540 45h12v52h-12zM552 45h30v12h-30zM570 57h12v38h-12z"/><path d="M650 22h12v56h-12zM662 22h30v12h-30zM680 34h12v44h-12z"/></g><g fill="#d9a8e9"><path d="M820 45h8v8h-8zM845 30h8v8h-8zM900 62h8v8h-8zM940 24h8v8h-8z"/></g>
+<text x="510" y="143" fill="#e5d9ff" font-family="monospace" font-size="25" font-weight="bold">SONGS ON REPEAT</text><text x="510" y="166" fill="#a99ac8" font-family="monospace" font-size="13">a little soundtrack for the midnight hours</text>
+</svg>
