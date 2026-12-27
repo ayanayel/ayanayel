@@ -54,5 +54,4 @@ I'm also exploring game development, particularly 2D games, character design, an
 - [GitHub](https://github.com/ayanayel)
 
 ---
-
 *Building, experimenting, and learning through projects.*
