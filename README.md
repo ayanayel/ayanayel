@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="assets/%D8%A8%D8%B3%D8%A8%D8%B3.gif" width="240" alt="Feroon, Mini and Spicy animated cats" />
+<img src="assets/Kawaii%20Cats%E2%80%99%20Cozy%20Animation%20Loop.gif" width="240" alt="Feroon, Mini and Spicy animated cats" />
 
 # Aya | AI & Robotics Developer
 
