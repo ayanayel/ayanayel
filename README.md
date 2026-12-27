@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="assets/cats.svg" width="100%" alt="Feroon, Mini and Spicy — my pixel-art companions" />
+<img src="assets/image.png" width="100%" alt="Feroon, Mini and Spicy — my pixel-art companions" />
 
 # Aya | AI & Robotics Developer
 
