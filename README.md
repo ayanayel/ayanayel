@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="assets/Pixel%20Cat%20Trio%20Walking%20Animation.gif" width="145" alt="Feroon, Mini and Spicy walking together in pixel art" />
+<img src="assets/Pixel%20Cat%20Trio%20Walking%20Animation.gif" width="190" alt="Feroon, Mini and Spicy walking together in pixel art" />
 
 # Aya | AI & Robotics Developer
 
