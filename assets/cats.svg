@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-labelledby="title desc">
+<title id="title">Feroon, Mini and Spicy</title>
+<desc id="desc">Three pixel-inspired cats in a midnight purple room.</desc>
+<rect width="900" height="270" rx="22" fill="#171329"/>
+<path d="M0 220H900" stroke="#514477" stroke-width="3"/>
+<g opacity=".75" fill="#b9a5ff"><path d="M80 35h8v8h-8zM170 75h6v6h-6zM450 28h8v8h-8zM730 55h6v6h-6zM820 30h8v8h-8z"/></g>
+<!-- Feroon -->
+<g transform="translate(105 36)">
+<path d="M48 88V38h28V18h30l18 20h35l18-20h30v20h28v50h-18v68H66V88z" fill="#30263e" stroke="#a98be8" stroke-width="5" shape-rendering="crispEdges"/>
+<path d="M75 47h25v25H75zM179 47h25v25h-25z" fill="#f2b95f"/>
+<path d="M82 54h10v12H82zM186 54h10v12h-10z" fill="#20182d"/>
+<path d="M125 82h18v8h-18zM133 90h8v8h-8z" fill="#d78caa"/>
+<path d="M45 150h185v35H45z" fill="#49366d" stroke="#a98be8" stroke-width="5"/>
+<text x="137" y="210" fill="#d7c5ff" font-family="monospace" font-size="25" text-anchor="middle" font-weight="bold">FEROON</text>
+</g>
+<!-- Mini -->
+<g transform="translate(365 36)">
+<path d="M48 88V38h28V18h30l18 20h35l18-20h30v20h28v50h-18v68H66V88z" fill="#e58a43" stroke="#ffc27c" stroke-width="5" shape-rendering="crispEdges"/>
+<path d="M75 47h25v25H75zM179 47h25v25h-25z" fill="#fff0bf"/>
+<path d="M82 54h10v12H82zM186 54h10v12h-10z" fill="#34213b"/>
+<path d="M125 82h18v8h-18zM133 90h8v8h-8z" fill="#8c4055"/>
+<path d="M45 150h185v35H45z" fill="#8b4b39" stroke="#ffc27c" stroke-width="5"/>
+<text x="137" y="210" fill="#ffe0b6" font-family="monospace" font-size="25" text-anchor="middle" font-weight="bold">MINI</text>
+</g>
+<!-- Spicy -->
+<g transform="translate(625 36)">
+<path d="M48 88V38h28V18h30l18 20h35l18-20h30v20h28v50h-18v68H66V88z" fill="#fff0df" stroke="#d9a8e9" stroke-width="5" shape-rendering="crispEdges"/>
+<path d="M48 88V38h28V18h30l18 20h-35v50zM163 38h35l18-20h30v20h28v50h-18v68h-45V88h-48z" fill="#d98b4d"/>
+<path d="M75 47h25v25H75zM179 47h25v25h-25z" fill="#f5c99b"/>
+<path d="M82 54h10v12H82zM186 54h10v12h-10z" fill="#34213b"/>
+<path d="M125 82h18v8h-18zM133 90h8v8h-8z" fill="#bd789d"/>
+<path d="M45 150h185v35H45z" fill="#55406f" stroke="#d9a8e9" stroke-width="5"/>
+<text x="137" y="210" fill="#f2d9ff" font-family="monospace" font-size="25" text-anchor="middle" font-weight="bold">SPICY</text>
+</g>
+</svg>
